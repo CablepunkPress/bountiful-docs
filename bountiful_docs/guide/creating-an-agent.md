@@ -13,13 +13,13 @@ bountiful create Alice
 Bountiful asks before it makes anything:
 
 ```
-Create Alice with ID=alice at ~/alice? [Y/n]
+Create Alice with ID=alice at ~/Alice? [Y/n]
 ```
 
 Press Return to say yes. Bountiful makes the agent and tells you how to start it:
 
 ```
-Created Alice at ~/alice.
+Created Alice at ~/Alice.
 Start Alice with 'bountiful alice'.
 ```
 
@@ -38,14 +38,14 @@ A few words can't be IDs, because Bountiful's commands use them, such as `create
 
 ## The agent's folder
 
-Each agent lives in its own folder in your home folder, named after its ID. Alice lives in `~/alice`. Everything that makes Alice who she is is in that folder:
+Each agent lives in its own folder in your home folder, named after its ID with each word capitalized. Alice lives in `~/Alice`. Everything that makes Alice who she is is in that folder:
 
 - **`agent.json`** holds the agent's ID and name.
 - **`persona.md`** describes the agent's personality, in plain words. You can edit it. Where it says `{{ name }}`, the agent's name goes in.
 - **`context/`** is a folder for notes the agent should keep in mind, such as background on a project. Its `_README.md` explains how to use it.
 - **`.gitignore`** matters only if you keep the folder in git. It keeps the agent's memory out of git.
 
-When you first start the agent, Bountiful adds a **`data/`** folder. It holds the agent's memory: its conversations and its logs. Each time the agent starts, Bountiful also saves a copy of its conversations in `data/backups/`, and keeps the newest 7.
+When you first start the agent, Bountiful adds a **`data/`** folder. It holds the agent's memory: its conversations and its logs. Each time the agent starts, once it has a conversation, Bountiful also saves a copy of it in `data/backups/`, and keeps the newest 7.
 
 Because each agent is just a folder, you can look inside it, edit it, and back it up like any other folder.
 

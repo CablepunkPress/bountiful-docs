@@ -59,5 +59,5 @@ The newest 20 logs of each kind are kept.
 Which tools each reply used is saved in the agent's database, in the `tools` column of the `messages` table. [Tools](tools.md) explains what it holds. To read it for one message, such as message 108 of the agent `alice`:
 
 ```bash
-sqlite3 -list ~/alice/data/alice.db "SELECT tools FROM messages WHERE seq = 108;" | python3 -m json.tool
+sqlite3 -list ~/Alice/data/alice.db "SELECT tools FROM messages WHERE seq = 108;" | python3 -m json.tool
 ```

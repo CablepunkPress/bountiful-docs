@@ -1,9 +1,9 @@
 # The agent folder
 
-An agent is a folder in the home folder, named by its ID, such as `~/alice`. Everything that is the agent's own is in it:
+An agent is a folder in the home folder, named by its ID with each word capitalized, such as `~/Alice`. Everything that is the agent's own is in it:
 
 ```
-~/alice/
+~/Alice/
     agent.json      who the agent is, and the tool groups it has added
     persona.md      its personality
     context/        notes it keeps in mind
@@ -85,7 +85,7 @@ data/
 - **The agent log** records each session's start and end, settings changes, tool calls, folds, and how long each request took. It's rotated, so it never grows past a fixed size.
 - **The server logs** have one file for each time a model server ran. The newest 20 of each kind are kept.
 - **The slots** hold the chat server's cache, saved when it stops and loaded when it starts again, so the conversation doesn't have to be read again from the start.
-- **The backups** are copies of the database, one made each time the agent starts, named with the time it was made in UTC, such as `alice-backup-2026-11-20T223000Z.db`. The newest 7 are kept (`backups_kept`). They're on the same drive as the database, so they guard against a damaged or deleted database, not a failed drive.
+- **The backups** are copies of the database, one made each time the agent starts once it has a conversation, named with the time it was made in UTC, such as `alice-backup-2026-11-20T223000Z.db`. The newest 7 are kept (`backups_kept`). They're on the same drive as the database, so they guard against a damaged or deleted database, not a failed drive.
 - **The lock**, `ID.lock`, is held while the agent runs, so the same agent can't be started twice at once. A second start is refused with "Alice is already running, in another window or terminal." The lock is let go when the agent stops, however it stops.
 
 `.gitignore` keeps `data/` out of git, so if you keep the agent's folder in git, its memory can't be pushed anywhere by accident.

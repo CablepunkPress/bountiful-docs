@@ -22,7 +22,7 @@ If the system's Python has moved to a new version since the venv was made, the v
 
 The first time, it also makes the clone pull-only, so nothing can be pushed from it to GitHub.
 
-Custom tool groups, in `~/bountiful/custom/tools/`, can need Python packages of their own. Each group lists them under `dependencies` in its `tool.json`, and `build.py` installs them into the venv. With no custom tools, this prints nothing.
+Custom tool groups, in `~/Bountiful/custom/tools/`, can need Python packages of their own. Each group lists them under `dependencies` in its `tool.json`, and `build.py` installs them into the venv. With no custom tools, this prints nothing.
 
 ## 2. basic-bot's build
 
@@ -47,7 +47,7 @@ The build works out what kind of computer this is:
 
 Profiles come with basic-bot, as files in `basic_bot/profiles/`. Each one says what kind of computer it needs. The build picks the largest profile for this backend that fits the memory, and writes its choice to `~/.bountiful/machine.toml`. Every agent on the computer uses that profile.
 
-If `~/bountiful/custom/profile/` holds a profile of your own, the build uses it instead, as [Profiles](profiles.md) explains.
+If `~/Bountiful/custom/profile/` holds a profile of your own, the build uses it instead, as [Profiles](profiles.md) explains.
 
 ### AI models
 

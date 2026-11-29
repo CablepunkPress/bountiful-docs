@@ -38,7 +38,7 @@ Two more subcommands work but aren't in the usage for now:
 
 `bountiful create NAME` makes the ID from the name. If the ID is taken, it tries `ID-1`, then `ID-2`, and so on. An ID counts as taken if it's registered, if it's a subcommand or a reserved word, or if something in the home folder already has that name, in any mix of capitals and small letters.
 
-It asks before it makes anything, so it only runs in a terminal. Then basic-bot makes the folder `~/ID`, writes `agent.json`, and copies in the template files. Last, the ID is registered.
+It asks before it makes anything, so it only runs in a terminal. Then basic-bot makes the agent's folder in home, named after the ID with each word capitalized (`~/Alice`, `~/Red-Queen`), writes `agent.json`, and copies in the template files. Last, the ID is registered.
 
 ## Updating
 
@@ -48,7 +48,7 @@ It checks, in order, that:
 
 1. the clone is a git clone,
 2. it's on `stable`,
-3. it has no changes of its own,
+3. it has no changes of its own to tracked files (files git doesn't track, such as a file manager's own, are ignored),
 4. GitHub can be reached.
 
 If the clone is already where `stable` is, there's nothing to do. Otherwise it prints the new release's tag and its notes, which are the tag's message, and asks. Then it runs `git pull`, and runs `python3 build.py` to rebuild.
@@ -66,9 +66,9 @@ The registry is Bountiful's list of agents, kept in `~/.bountiful/agents.json`. 
 }
 ```
 
-It doesn't need to record where each agent's folder is, because the folder always follows from the ID: agent `alice` is always in `~/alice`. The ID, the folder's name, and the name of the agent's database are the same word.
+It doesn't need to record where each agent's folder is, because the folder always follows from the ID: agent `alice` is always in `~/Alice`, and its database is `alice.db`.
 
-**Registering** an ID makes it something `bountiful ID` can start. Before it registers an ID, basic-bot checks that `~/ID` exists, holds an `agent.json`, and that the ID in that file is this ID.
+**Registering** an ID makes it something `bountiful ID` can start. Before it registers an ID, basic-bot checks that the agent's folder exists, holds an `agent.json`, and that the ID in that file is this ID.
 
 **Forgetting** an ID only takes it off the list. Nothing in the agent's folder is touched.
 

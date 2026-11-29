@@ -8,13 +8,13 @@ A tool is plain Python. The chat model never runs a tool itself. It writes a too
 | --- | --- | --- |
 | Core tools | basic-bot's memory and system groups, in `basic_bot/tool_groups/` | every agent |
 | Built-in tools | the groups Bountiful gives every agent, named in the `bountiful` command | every agent |
-| Plugin tools | an installed package, such as extend-a-bot's `tool_box/`, or `~/bountiful/custom/tools/` | agents that have added them |
+| Plugin tools | an installed package, such as extend-a-bot's `tool_box/`, or `~/Bountiful/custom/tools/` | agents that have added them |
 
 The core tools come with basic-bot. The memory group has `search_archive` and `recall_message`, explained in [Memory](memory.md). The system group has `date_and_time`, which reads the date and time from your computer, in its own time zone and in UTC. The agent tells you the time in your own time zone unless you ask for UTC. Like every group, each is a folder with a `tool.json`.
 
 Bountiful has one built-in group, docs, which comes with bountiful-docs. Its two tools read these docs: `list_docs` lists every page with its title, and `read_doc` reads one page whole. Built-in tools can't be added or removed.
 
-Plugin tools are added and removed one agent at a time. Plugins you write yourself are custom tools, and live in `~/bountiful/custom/tools/`.
+Plugin tools are added and removed one agent at a time. Plugins you write yourself are custom tools, and live in `~/Bountiful/custom/tools/`.
 
 basic-bot runs every tool, but only the core tools belong to it. It never names a plugin or a custom group (such as wikipedia or google) in its code. A package offers plugin tools by plugging into basic-bot's tools jack: extend-a-bot's `pyproject.toml` declares its `tool_box/` folder under the `basic_bot.tool_groups` entry point, and basic-bot finds it there. bountiful-docs plugs its docs group into the same jack.
 

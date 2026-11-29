@@ -70,8 +70,8 @@ Bountiful is downloaded with git. This makes a copy of it called a clone. Put it
 
 ```bash
 cd ~
-git clone https://github.com/CablepunkPress/bountiful.git
-cd bountiful
+git clone https://github.com/CablepunkPress/Bountiful.git
+cd Bountiful
 ```
 
 You don't need a GitHub account. Use `git clone` rather than downloading a zip file, because Bountiful updates itself through git.
@@ -120,6 +120,6 @@ It shows the list of commands. Bountiful is installed, and you're ready to creat
 
 ## Where everything went
 
-- **The clone**, `~/bountiful`, holds Bountiful itself.
+- **The clone**, `~/Bountiful`, holds Bountiful itself, and your own additions in its `custom/` folder.
 - **`~/.bountiful`** holds llama.cpp, the AI models, and Bountiful's records. The dot at the start of its name hides it in most file browsers.
 - **The `bountiful` command** is in `~/.local/bin`. The setup adds that folder to your PATH, the list of folders your terminal searches for commands. It does this with one line at the end of your shell's startup file, such as `~/.zshrc` on a Mac.

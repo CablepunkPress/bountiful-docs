@@ -4,7 +4,7 @@ What the words in these docs mean. These are also the names we've agreed on, for
 
 **Agent.** An AI model plus a harness. The harness gives the model a name, a persona, memory, and tools, so it becomes something you can talk to over time. We say agent, not assistant.
 
-**Agent folder.** The folder that holds one agent, such as `~/alice`. Everything that belongs to that agent is in it.
+**Agent folder.** The folder that holds one agent, such as `~/Alice`: its ID with each word capitalized. Everything that belongs to that agent is in it.
 
 **API key.** A secret code, like a password, that lets a program use an online service on your account.
 
@@ -28,7 +28,7 @@ What the words in these docs mean. These are also the names we've agreed on, for
 
 **Core tools.** The tool groups that come with basic-bot, so every agent has them: memory, for searching its past conversations, and system, for the date and time. They can't be added or removed.
 
-**Custom tools.** Plugin tools the user writes, kept in `~/bountiful/custom/tools/`.
+**Custom tools.** Plugin tools the user writes, kept in the clone's `custom/tools/` folder, such as `~/Bountiful/custom/tools/`.
 
 **Drafter.** A small, fast helper that guesses the chat model's next few tokens, so the chat model can check several at once and answer faster.
 

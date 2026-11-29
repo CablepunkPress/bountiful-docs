@@ -32,7 +32,7 @@ The choice is written to `~/.bountiful/machine.toml`. Each time an agent starts,
 
 ## A profile of your own
 
-You can use a profile of your own instead of Bountiful's. Put it in `~/bountiful/custom/profile/`, then run `python3 build.py`. The build uses it in place of Bountiful's, and downloads the models it names.
+You can use a profile of your own instead of Bountiful's. Put it in `~/Bountiful/custom/profile/`, then run `python3 build.py`. The build uses it in place of Bountiful's, and downloads the models it names.
 
 - **Only one profile may be there.** With two or more, the build stops and names them.
 - **It always wins.** The build doesn't compare its memory with the computer's. That's your call.
